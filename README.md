@@ -77,15 +77,17 @@ Selected technical projects, lab documentation, and security reports will be fea
 
 </div>
 
-## `$ connect`
+## `$ connect✌`
+
+[GitHub](https://github.com/benmqbl) · [TryHackMe](https://tryhackme.com/p/benmqbl)
+
+[Discord](https://discord.com/users/1573026080871424202) · [YouTube](https://www.youtube.com/@benmqbl)
 
 <div align="center">
 
 <img src="https://www.gitskins.com/api/section/social?username=benmqbl&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F360342630%3Fu%3Da5ff30ffb654a72d17bd305ea5fc68d210f71a7f%26v%3D4" alt="Social links" />
 
-[GitHub](https://github.com/benmqbl) · [TryHackMe](https://tryhackme.com/p/benmqbl)
 
-[Discord](https://discord.com/users/1573026080871424202) · [YouTube](https://www.youtube.com/@benmqbl)
 
 </div>
 
