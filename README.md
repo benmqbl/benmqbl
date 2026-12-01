@@ -85,7 +85,7 @@ Selected technical projects, lab documentation, and security reports will be fea
 
 [GitHub](https://github.com/benmqbl) · [TryHackMe](https://tryhackme.com/p/benmqbl)
 
-**Discord:** `benmqbl` · **YouTube:** `benmqbl`
+**Discord:** `benmqbl` · [YouTube](https://www.youtube.com/@benmqbl)
 
 </div>
 
